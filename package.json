@@ -1,0 +1,22 @@
+{
+  "name": "arktype-macro-bench",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@ark/schema": "^0.56.0",
+    "arktype": "^2.1.28",
+    "tinybench": "^6.0.0"
+  }
+}
